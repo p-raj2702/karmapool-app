@@ -1,3 +1,88 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A diverse group of people collaborating on a project.",
+      "imageUrl": "https://images.unsplash.com/photo-1699371828469-44fe21662152?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb21tdW5pdHklMjBjb2xsYWJvcmF0aW9ufGVufDB8fHx8MTc2MTIyMDE1MHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community collaboration"
+    },
+    {
+      "id": "guitar-lesson",
+      "description": "A person teaching another person how to play guitar.",
+      "imageUrl": "https://images.unsplash.com/photo-1670853781884-72204de6b910?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxndWl0YXIlMjBsZXNzb258ZW58MHx8fHwxNzYxMjMzOTAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "guitar lesson"
+    },
+    {
+      "id": "yoga-class",
+      "description": "A person in a yoga pose in a calm environment.",
+      "imageUrl": "https://images.unsplash.com/photo-1758274535230-3641d0632878?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8eW9nYSUyMHBhcmt8ZW58MHx8fHwxNzYxMTYyMzQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yoga park"
+    },
+    {
+      "id": "cooking-class",
+      "description": "Hands preparing fresh vegetables on a kitchen counter.",
+      "imageUrl": "https://images.unsplash.com/photo-1551218808-94e220e084d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb29raW5nJTIwY2xhc3N8ZW58MHx8fHwxNzYxMTkzNDA5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cooking class"
+    },
+    {
+      "id": "language-exchange",
+      "description": "Two people from different cultures talking over coffee.",
+      "imageUrl": "https://images.unsplash.com/photo-1758611970051-69f179d83cba?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxsYW5ndWFnZSUyMGV4Y2hhbmdlfGVufDB8fHx8MTc2MTIzMzkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "language exchange"
+    },
+    {
+      "id": "gardening-help",
+      "description": "Someone helping with gardening in a sunny backyard.",
+      "imageUrl": "https://images.unsplash.com/photo-1683316924890-6a8c5ab10d29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnYXJkZW5pbmclMjBoZWxwfGVufDB8fHx8MTc2MTIzMzkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gardening help"
+    },
+    {
+      "id": "tech-support",
+      "description": "A person helping an elderly individual with a laptop.",
+      "imageUrl": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWNoJTIwc3VwcG9ydHxlbnwwfHx8fDE3NjEyMzM5MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech support"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Portrait of a smiling woman.",
+      "imageUrl": "https://images.unsplash.com/photo-1690444963408-9573a17a8058?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWlsaW5nJTIwd29tYW58ZW58MHx8fHwxNzYxMTg3MzcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling woman"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Portrait of a smiling man.",
+      "imageUrl": "https://images.unsplash.com/photo-1692220438329-e1ac8f1d2513?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzbWlsaW5nJTIwbWFufGVufDB8fHx8MTc2MTE3NDU2N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smiling man"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Portrait of a person with a friendly expression.",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjEyMjc5NjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "user-avatar-1",
+      "description": "Avatar for a user.",
+      "imageUrl": "https://images.unsplash.com/photo-1640951613773-54706e06851d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwYXZhdGFyfGVufDB8fHx8MTc2MTE2OTM4N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person avatar"
+    },
+    {
+      "id": "user-avatar-2",
+      "description": "Avatar for another user.",
+      "imageUrl": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHx3b21hbiUyMGF2YXRhcnxlbnwwfHx8fDE3NjExOTA4NDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman avatar"
+    },
+    {
+      "id": "user-avatar-3",
+      "description": "Avatar for a third user.",
+      "imageUrl": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxtYW4lMjBhdmF0YXJ8ZW58MHx8fHwxNzYxMTM5MTU3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "man avatar"
+    },
+    {
+      "id": "user-avatar-4",
+      "description": "Avatar for a fourth user.",
+      "imageUrl": "https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2MTIwMDQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person face"
+    }
+  ]
 }
