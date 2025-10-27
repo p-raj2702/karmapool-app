@@ -54,6 +54,65 @@ export const featuredServices: Service[] = [
   },
 ];
 
+export const allServices: Service[] = [
+  ...featuredServices,
+  {
+    id: '4',
+    title: 'Home-cooked Meal Prep',
+    description: 'Too busy to cook? I can help prepare healthy and delicious meals for your week.',
+    category: 'Food',
+    imageId: 'cooking-class',
+    user: {
+      name: 'David Chen',
+      avatarId: 'user-avatar-4',
+    },
+  },
+  {
+    id: '5',
+    title: 'Basic Bike Maintenance',
+    description: 'Learn to fix a flat tire, adjust your brakes, and keep your bike in top shape.',
+    category: 'DIY',
+    imageId: 'bike-maintenance',
+    user: {
+      name: 'Maria Rodriguez',
+      avatarId: 'user-avatar-2',
+    },
+  },
+  {
+    id: '6',
+    title: 'Resume & Cover Letter Review',
+    description: 'Get feedback on your job application materials to land your dream job.',
+    category: 'Professional',
+    imageId: 'resume-review',
+    user: {
+      name: 'John Doe',
+      avatarId: 'user-avatar-1',
+    },
+  },
+  {
+    id: '7',
+    title: 'Pet Sitting (Cats & Dogs)',
+    description: 'Going out of town? I\'ll take care of your furry friends while you\'re away.',
+    category: 'Pets',
+    imageId: 'pet-sitting',
+    user: {
+      name: 'Emily White',
+      avatarId: 'user-avatar-3',
+    },
+  },
+  {
+    id: '8',
+    title: 'Digital Marketing Consultation',
+    description: 'Need help with your social media or online presence? Let\'s chat about your strategy.',
+    category: 'Business',
+    imageId: 'digital-marketing',
+    user: {
+      name: 'Chris Lee',
+      avatarId: 'user-avatar-4',
+    },
+  },
+];
+
 export const testimonials: Testimonial[] = [
   {
     id: '1',

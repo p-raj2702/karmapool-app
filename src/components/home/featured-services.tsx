@@ -6,6 +6,7 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/componen
 import { Badge } from '@/components/ui/badge';
 import { Button } from '../ui/button';
 import { ArrowRight } from 'lucide-react';
+import Link from 'next/link';
 
 export function FeaturedServices() {
   return (
@@ -68,9 +69,11 @@ export function FeaturedServices() {
           })}
         </div>
          <div className="flex justify-center mt-12">
-            <Button size="lg" variant="outline">
-                Explore All Services
-                <ArrowRight className="ml-2 h-4 w-4" />
+            <Button size="lg" variant="outline" asChild>
+                <Link href="/explore">
+                    Explore All Services
+                    <ArrowRight className="ml-2 h-4 w-4" />
+                </Link>
             </Button>
         </div>
       </div>

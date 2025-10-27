@@ -31,16 +31,28 @@
       "imageHint": "language exchange"
     },
     {
-      "id": "gardening-help",
-      "description": "Someone helping with gardening in a sunny backyard.",
-      "imageUrl": "https://images.unsplash.com/photo-1683316924890-6a8c5ab10d29?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxnYXJkZW5pbmclMjBoZWxwfGVufDB8fHx8MTc2MTIzMzkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "gardening help"
+      "id": "bike-maintenance",
+      "description": "Close-up of a person repairing a bicycle.",
+      "imageUrl": "https://images.unsplash.com/photo-1579771148285-8b383c393893?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxiaWtlJTIwbWFpbnRlbmFuY2V8ZW58MHx8fHwxNzYxMzk5NDAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bike maintenance"
     },
     {
-      "id": "tech-support",
-      "description": "A person helping an elderly individual with a laptop.",
-      "imageUrl": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx0ZWNoJTIwc3VwcG9ydHxlbnwwfHx8fDE3NjEyMzM5MDJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "tech support"
+      "id": "resume-review",
+      "description": "A person reviewing a document with a pen.",
+      "imageUrl": "https://images.unsplash.com/photo-1556740738-b6a63e27c4df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxyZXN1bWUlMjByZXZpZXd8ZW58MHx8fHwxNzYxMzk5NDU4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "resume review"
+    },
+    {
+      "id": "pet-sitting",
+      "description": "A person playing with a happy dog.",
+      "imageUrl": "https://images.unsplash.com/photo-1548681528-6a5c45b66b42?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwZXQlMjBzaXR0aW5nfGVufDB8fHx8MTc2MTM5OTQ4OXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pet sitting"
+    },
+    {
+      "id": "digital-marketing",
+      "description": "A person working on a laptop with charts and graphs.",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxEaWdpdGFsJTIwTWFya2V0aW5nfGVufDB8fHx8MTc2MTM5OTUyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital marketing"
     },
     {
       "id": "testimonial-1",
