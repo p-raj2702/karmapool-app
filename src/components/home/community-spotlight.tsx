@@ -1,6 +1,7 @@
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Users, Trophy, Sparkles } from 'lucide-react';
+import Link from 'next/link';
 
 export function CommunitySpotlight() {
   return (
@@ -62,7 +63,9 @@ export function CommunitySpotlight() {
           </Card>
         </div>
         <div className="flex justify-center mt-12">
-            <Button size="lg">Explore Communities</Button>
+            <Button size="lg" asChild>
+              <Link href="/communities">Explore Communities</Link>
+            </Button>
         </div>
       </div>
     </section>

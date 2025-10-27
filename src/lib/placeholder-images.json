@@ -95,6 +95,42 @@
       "description": "Avatar for a fourth user.",
       "imageUrl": "https://images.unsplash.com/flagged/photo-1570612861542-284f4c12e75f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwZXJzb24lMjBmYWNlfGVufDB8fHx8MTc2MTIwMDQ3Nnww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "person face"
+    },
+    {
+      "id": "community-techies",
+      "description": "A group of people working on laptops in a modern office.",
+      "imageUrl": "https://images.unsplash.com/photo-1557088788-9a50bfe274ce?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVjaCUyMGNvbW11bml0eXxlbnwwfHx8fDE3NjE1NzEzMDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech community"
+    },
+    {
+      "id": "community-artists",
+      "description": "A colorful artists' studio with paintings and supplies.",
+      "imageUrl": "https://images.unsplash.com/photo-1613574714687-c33b9e90200d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhcnQlMjBzdHVkaW98ZW58MHx8fHwxNzYxNTY1NzMzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art studio"
+    },
+    {
+      "id": "community-gardeners",
+      "description": "A lush community garden with people tending to plants.",
+      "imageUrl": "https://images.unsplash.com/photo-1628243989859-db92e2de1340?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjb21tdW5pdHklMjBnYXJkZW58ZW58MHx8fHwxNzYxNTUyMDc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community garden"
+    },
+    {
+      "id": "community-writers",
+      "description": "A cozy library with shelves full of books.",
+      "imageUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxsaWJyYXJ5JTIwYm9va3N8ZW58MHx8fHwxNzYxNTM0ODczfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "library books"
+    },
+    {
+      "id": "community-musicians",
+      "description": "A stage with musical instruments and microphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1525018923-1ebe8261a6a6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtdXNpYyUyMHN0YWdlfGVufDB8fHx8MTc2MTU3MTMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "music stage"
+    },
+    {
+      "id": "community-foodies",
+      "description": "A vibrant farmer's market with fresh produce.",
+      "imageUrl": "https://images.unsplash.com/photo-1526399743290-f73cb4022f48?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxmYXJtZXJzJTIwbWFya2V0fGVufDB8fHx8MTc2MTUwOTE4MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "farmers market"
     }
   ]
 }
