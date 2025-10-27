@@ -1,7 +1,9 @@
+
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { ArrowRight, PlayCircle } from 'lucide-react';
+import Link from 'next/link';
 
 export function Hero() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'hero');
@@ -29,8 +31,10 @@ export function Hero() {
             Give an hour of your talent, get an hour of someone else's.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mt-6">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground">
-              Get Started <ArrowRight className="ml-2 h-5 w-5" />
+            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground" asChild>
+              <Link href="/signup">
+                Get Started <ArrowRight className="ml-2 h-5 w-5" />
+              </Link>
             </Button>
             <Button size="lg" variant="outline" className="bg-black/20 text-white border-white/50 hover:bg-white/10">
               <PlayCircle className="mr-2 h-5 w-5" /> How It Works

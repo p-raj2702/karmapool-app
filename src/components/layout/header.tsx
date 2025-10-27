@@ -1,3 +1,4 @@
+
 'use client';
 
 import Link from 'next/link';
@@ -34,8 +35,12 @@ export function Header() {
         </div>
 
         <div className="flex flex-1 items-center justify-end gap-2">
-          <Button variant="ghost" className="hidden sm:inline-flex">Log In</Button>
-          <Button className="hidden sm:inline-flex">Sign Up</Button>
+          <Button variant="ghost" className="hidden sm:inline-flex" asChild>
+            <Link href="/login">Log In</Link>
+          </Button>
+          <Button className="hidden sm:inline-flex" asChild>
+            <Link href="/signup">Sign Up</Link>
+          </Button>
         </div>
 
         <Sheet>
@@ -62,8 +67,12 @@ export function Header() {
                 ))}
               </div>
               <div className="mt-8 flex flex-col gap-2">
-                 <Button variant="outline">Log In</Button>
-                 <Button>Sign Up</Button>
+                 <Button variant="outline" asChild>
+                    <Link href="/login">Log In</Link>
+                 </Button>
+                 <Button asChild>
+                    <Link href="/signup">Sign Up</Link>
+                 </Button>
               </div>
             </div>
           </SheetContent>

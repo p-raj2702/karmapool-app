@@ -1,4 +1,6 @@
+
 import { Button } from '@/components/ui/button';
+import Link from 'next/link';
 
 export function CtaSection() {
   return (
@@ -14,8 +16,8 @@ export function CtaSection() {
           </p>
         </div>
         <div className="mx-auto w-full max-w-sm space-y-2">
-          <Button type="submit" size="lg" className="w-full">
-            Get Started for Free
+          <Button size="lg" className="w-full" asChild>
+            <Link href="/signup">Get Started for Free</Link>
           </Button>
           <p className="text-xs text-muted-foreground">
             Give an hour, get an hour. It's that simple.
