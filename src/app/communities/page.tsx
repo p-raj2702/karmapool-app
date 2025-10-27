@@ -1,13 +1,20 @@
 'use client';
 
+import { useState } from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import { allCommunities } from '@/lib/communities';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Users } from 'lucide-react';
+import { Users, Check } from 'lucide-react';
 
 export default function CommunitiesPage() {
+  const [joinedCommunities, setJoinedCommunities] = useState<Set<string>>(new Set());
+
+  const handleJoin = (communityId: string) => {
+    setJoinedCommunities((prev) => new Set(prev).add(communityId));
+  };
+
   return (
     <div className="container py-12 md:py-16">
       <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
@@ -22,6 +29,7 @@ export default function CommunitiesPage() {
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3 lg:gap-8">
         {allCommunities.map((community) => {
           const placeholder = PlaceHolderImages.find((p) => p.id === community.imageId);
+          const isJoined = joinedCommunities.has(community.id);
           return (
             <Card key={community.id} className="flex flex-col overflow-hidden hover:shadow-xl transition-shadow duration-300">
               <CardHeader className="p-0">
@@ -45,9 +53,22 @@ export default function CommunitiesPage() {
                 <div className="flex justify-between items-center mt-4">
                     <div className="flex items-center gap-2 text-sm text-muted-foreground">
                         <Users className="h-4 w-4" />
-                        <span>{community.memberCount} members</span>
+                        <span>{isJoined ? community.memberCount + 1 : community.memberCount} members</span>
                     </div>
-                    <Button variant="outline">Join</Button>
+                    <Button 
+                      variant={isJoined ? "secondary" : "outline"} 
+                      onClick={() => handleJoin(community.id)}
+                      disabled={isJoined}
+                    >
+                      {isJoined ? (
+                        <>
+                          <Check className="mr-2 h-4 w-4" />
+                          Joined
+                        </>
+                      ) : (
+                        'Join'
+                      )}
+                    </Button>
                 </div>
               </CardContent>
             </Card>
